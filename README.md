@@ -145,6 +145,12 @@ Qt Creator를 사용하면 `CMakeLists.txt`를 열어 더 쉽게 빌드하고 �
 7. 한 줄이 모두 채워지면 해당 라인이 삭제되고 이펙트가 재생됩니다.
 8. 새 블록을 배치할 수 없는 상태가 되면 게임이 종료됩니다.
 
+## 실행 화면
+
+<p align="center"> <img src="assets/screenshot-1.png" alt="qml-tetris 실행 화면 1" width="45%"> <img src="assets/screenshot-2.png" alt="qml-tetris 실행 화면 2" width="45%"> </p>
+
+게임 진행 화면, 다음 블록 미리보기, 고정된 블록, 예상 낙하지점 등을 확인할 수 있습니다.
+
 ## 향후 개선 아이디어
 
 - 점수 시스템 추가
